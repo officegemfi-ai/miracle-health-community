@@ -1,6 +1,6 @@
 {
  "note": "The Library watch's open review list (scripts/library_watch.py in miracle-health-community), kept from run to run. items: studies still to review. done: reviewed and left out (ticked in the review issue), never listed again. not_relevant: read and found not to report a marker for that compound, so not read again (a full pass reads everything again).",
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "items": [
   {
    "id": "afamelanotide",
@@ -682,6 +682,28 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "ashwagandha",
+   "name": "Ashwagandha",
+   "via": "",
+   "pmid": "43212910",
+   "title": "Non‐pharmacological Modulation Of Neuroendocrine And Metabolic Dysfunction In Alzheimer’s Disease.",
+   "journal": "Alzheimers Dement",
+   "year": "2026",
+   "doi": "10.1002/alz71969_005419",
+   "pmc": "PMC13886956",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "110 patients with Alzheimer's disease receiving combined intervention",
+     "design": "cross-sectional interventional study",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "b12",
@@ -1957,6 +1979,28 @@
    "first_seen": "2026-11-16"
   },
   {
+   "id": "canagliflozin",
+   "name": "Canagliflozin",
+   "via": "",
+   "pmid": "43193220",
+   "title": "Comparative Analysis of SGLT2 Inhibitors Efficacy in Placebo-Controlled RCTs Based on Dose-Response and Ethnicity in Adults With Type 2 Diabetes: A Systematic Review and Meta-Analysis.",
+   "journal": "Clin Ther",
+   "year": "2026",
+   "doi": "10.1016/j.clinthera.2026.11.011",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "adults with type 2 diabetes in placebo-controlled trials of SGLT2 inhibitors",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "cerebrolysin",
    "name": "Cerebrolysin",
    "via": "",
@@ -2622,6 +2666,35 @@
    ],
    "by": "Claude",
    "first_seen": "2026-11-09"
+  },
+  {
+   "id": "coq10",
+   "name": "CoQ10",
+   "via": "",
+   "pmid": "43210617",
+   "title": "Lipid-modifying activity of coenzyme Q10 supplementation: Meta-evidence from an umbrella of meta-analysis of randomized controlled trials.",
+   "journal": "Medicine (Baltimore)",
+   "year": "2026",
+   "doi": "10.1097/md.0000000000051998",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "lipids",
+     "direction": "down",
+     "who": "people in randomized controlled trials pooled in umbrella meta-analysis",
+     "design": "umbrella meta-analysis of meta-analyses",
+     "gap": true
+    },
+    {
+     "marker": "lipids",
+     "direction": "up",
+     "who": "people in randomized controlled trials pooled in umbrella meta-analysis",
+     "design": "umbrella meta-analysis of meta-analyses",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "creatine",
@@ -3457,6 +3530,35 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "curcumin",
+   "name": "Curcumin",
+   "via": "",
+   "pmid": "43200498",
+   "title": "Potential effects of massage therapy and curcumin supplementation as complementary therapies on metabolic and inflammation parameters in type 2 diabetic patients.",
+   "journal": "J Bodyw Mov Ther",
+   "year": "2026",
+   "doi": "10.1016/j.jbmt.2026.05.041",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "37 T2DM participants; curcumin group, fasting plasma glucose after 4 weeks",
+     "design": "pilot randomized intervention with control group",
+     "gap": true
+    },
+    {
+     "marker": "glucose",
+     "direction": "mixed",
+     "who": "37 T2DM participants; curcumin group, fasting plasma glucose after 4 weeks",
+     "design": "pilot randomized intervention with control group",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "dapagliflozin",
    "name": "Dapagliflozin",
    "via": "",
@@ -4246,6 +4348,28 @@
    "id": "dapagliflozin",
    "name": "Dapagliflozin",
    "via": "",
+   "pmid": "43064056",
+   "title": "Effects of Dapagliflozin on Inflammatory Biomarkers and Associations With Clinical Outcomes in CKD: Findings From the DAPA-CKD Trial.",
+   "journal": "Am J Kidney Dis",
+   "year": "2026",
+   "doi": "10.1053/j.ajkd.2026.07.028",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "hematocrit",
+     "direction": "no change",
+     "who": "",
+     "design": "",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "dapagliflozin",
+   "name": "Dapagliflozin",
+   "via": "",
    "pmid": "43064936",
    "title": "Effects of dapagliflozin on inflammatory biomarkers and cardiac function in patients with acute myocardial infarction after percutaneous coronary intervention and type 2 diabetes: an exploratory observational study with propensity score matching.",
    "journal": "BMC Cardiovasc Disord",
@@ -4409,6 +4533,50 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "dapagliflozin",
+   "name": "Dapagliflozin",
+   "via": "",
+   "pmid": "43193220",
+   "title": "Comparative Analysis of SGLT2 Inhibitors Efficacy in Placebo-Controlled RCTs Based on Dose-Response and Ethnicity in Adults With Type 2 Diabetes: A Systematic Review and Meta-Analysis.",
+   "journal": "Clin Ther",
+   "year": "2026",
+   "doi": "10.1016/j.clinthera.2026.11.011",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "adults with type 2 diabetes in placebo-controlled RCTs of approved SGLT2 inhibitor doses",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "dapagliflozin",
+   "name": "Dapagliflozin",
+   "via": "",
+   "pmid": "43219391",
+   "title": "Efficacy and Safety of Sodium-Glucose Cotransporter-2 (SGLT2) Inhibitors Versus Standard Care in Children With Chronic Kidney Disease: A Systematic Review and Meta-Analysis.",
+   "journal": "Cureus",
+   "year": "2026",
+   "doi": "10.7759/cureus.119987",
+   "pmc": "PMC13888835",
+   "effects": [
+    {
+     "marker": "kidney",
+     "direction": "down",
+     "who": "children with CKD receiving SGLT2 inhibitors in single-arm studies",
+     "design": "systematic review and meta-analysis of single-arm studies",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "dhea",
@@ -4854,6 +5022,35 @@
    ],
    "by": "Claude",
    "first_seen": "2026-11-23"
+  },
+  {
+   "id": "dulaglutide",
+   "name": "Dulaglutide",
+   "via": "",
+   "pmid": "43211247",
+   "title": "Impact of early use of glucagon like peptide-1 receptor agonism-based therapies following an acute cardiovascular event on cardio-metabolic outcomes: A systematic review and meta-analysis.",
+   "journal": "Diabetes Metab Syndr",
+   "year": "2026",
+   "doi": "10.1016/j.dsx.2026.103518",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "patients with acute cardiovascular events given early GLP1RA-based therapy (pooled single-arm data)",
+     "design": "systematic review and meta-analysis",
+     "gap": false
+    },
+    {
+     "marker": "lipids",
+     "direction": "down",
+     "who": "patients with acute cardiovascular events given early GLP1RA-based therapy (pooled single-arm data)",
+     "design": "systematic review and meta-analysis",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "dutasteride",
@@ -5750,6 +5947,57 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "empagliflozin",
+   "name": "Empagliflozin",
+   "via": "",
+   "pmid": "43193220",
+   "title": "Comparative Analysis of SGLT2 Inhibitors Efficacy in Placebo-Controlled RCTs Based on Dose-Response and Ethnicity in Adults With Type 2 Diabetes: A Systematic Review and Meta-Analysis.",
+   "journal": "Clin Ther",
+   "year": "2026",
+   "doi": "10.1016/j.clinthera.2026.11.011",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "adults with type 2 diabetes in placebo-controlled RCTs of SGLT2 inhibitors",
+     "design": "systematic review and meta-analysis",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "empagliflozin",
+   "name": "Empagliflozin",
+   "via": "",
+   "pmid": "43206862",
+   "title": "Real-world safety and effectiveness of empagliflozin (Diampa®) alone or in combination with metformin (Diampa-M®) in patients with type 2 diabetes mellitus in Pakistan: a multicenter observational study.",
+   "journal": "BMC Endocr Disord",
+   "year": "2026",
+   "doi": "10.1186/s12902-026-02552-z",
+   "pmc": "PMC13884564",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "952 Pakistani adults with type 2 diabetes on empagliflozin alone or with metformin",
+     "design": "multicenter prospective observational study, 6 months",
+     "gap": false
+    },
+    {
+     "marker": "kidney",
+     "direction": "no change",
+     "who": "952 Pakistani adults with type 2 diabetes on empagliflozin alone or with metformin",
+     "design": "multicenter prospective observational study, 6 months",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "enclomiphene",
@@ -7763,6 +8011,28 @@
    "id": "iron",
    "name": "Iron",
    "via": "",
+   "pmid": "43048720",
+   "title": "Efficacy of a single dose of postoperative intravenous iron on erythropoietic recovery for Return to Intended Oncological Therapy in patients with head and neck cancer: A randomized controlled trial.",
+   "journal": "J Anaesthesiol Clin Pharmacol",
+   "year": "2026",
+   "doi": "10.4103/joacp.joacp_350_26",
+   "pmc": "PMC13777154",
+   "effects": [
+    {
+     "marker": "hematocrit",
+     "direction": "up",
+     "who": "80 head and neck cancer patients after major surgery receiving IV or oral iron",
+     "design": "randomized controlled trial",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "iron",
+   "name": "Iron",
+   "via": "",
    "pmid": "43054444",
    "title": "Plummer-Vinson Syndrome in a Middle-Aged Woman With Progressive Dysphagia, Iron-Deficiency Anemia, and Coexisting Unilateral Nasal Obstruction: A Case Report.",
    "journal": "Clin Case Rep",
@@ -8614,6 +8884,28 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "leuprolide",
+   "name": "Leuprolide",
+   "via": "",
+   "pmid": "43202490",
+   "title": "Intra-Individual Variations in Surrogate Parameters of Kidney Function During Five Years of Gender-Affirming Hormone Therapy.",
+   "journal": "Clin Endocrinol (Oxf)",
+   "year": "2026",
+   "doi": "10.1111/cen.70247",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "kidney",
+     "direction": "mixed",
+     "who": "transfeminine adults on gender-affirming hormone therapy",
+     "design": "longitudinal cohort study",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "leuprolide",
@@ -9703,6 +9995,86 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "liraglutide",
+   "name": "Liraglutide",
+   "via": "",
+   "pmid": "43211247",
+   "title": "Impact of early use of glucagon like peptide-1 receptor agonism-based therapies following an acute cardiovascular event on cardio-metabolic outcomes: A systematic review and meta-analysis.",
+   "journal": "Diabetes Metab Syndr",
+   "year": "2026",
+   "doi": "10.1016/j.dsx.2026.103518",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "patients with acute cardiovascular event treated with GLP1RA-based therapy within 14 days (pooled single-arm data)",
+     "design": "systematic review and meta-analysis",
+     "gap": false
+    },
+    {
+     "marker": "lipids",
+     "direction": "down",
+     "who": "patients with acute cardiovascular event treated with GLP1RA-based therapy within 14 days (pooled single-arm data)",
+     "design": "systematic review and meta-analysis",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "liraglutide",
+   "name": "Liraglutide",
+   "via": "",
+   "pmid": "43213322",
+   "title": "Role of Liraglutide on Vascular Perfusion and Cardiac Function in Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+   "journal": "Endocrinol Diabetes Metab",
+   "year": "2027",
+   "doi": "10.1002/edm2.70404",
+   "pmc": "PMC13887103",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "adults with type 2 diabetes in five randomised controlled trials (430 participants)",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": false
+    },
+    {
+     "marker": "glucose",
+     "direction": "up",
+     "who": "adults with type 2 diabetes in five randomised controlled trials (430 participants)",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "liraglutide",
+   "name": "Liraglutide",
+   "via": "",
+   "pmid": "43213718",
+   "title": "Preconception liraglutide exposure, endocrine-metabolic changes, and reproductive outcomes with clinician-selected letrozole or clomiphene in anovulatory PCOS: a prospective observational cohort study.",
+   "journal": "Front Endocrinol (Lausanne)",
+   "year": "2026",
+   "doi": "10.3389/fendo.2026.1988543",
+   "pmc": "PMC13881511",
+   "effects": [
+    {
+     "marker": "testosterone",
+     "direction": "down",
+     "who": "154 women with anovulatory PCOS during liraglutide preconception phase",
+     "design": "prospective observational cohort study",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "ltheanine",
    "name": "L-theanine",
    "via": "",
@@ -10379,6 +10751,28 @@
    ],
    "by": "Claude",
    "first_seen": "2026-11-07"
+  },
+  {
+   "id": "mazdutide",
+   "name": "Mazdutide",
+   "via": "",
+   "pmid": "43208344",
+   "title": "Metabolic comorbidity burden and body-composition response to four standardized weight-management regimens in Chinese adults with obesity: a retrospective cohort study.",
+   "journal": "Front Nutr",
+   "year": "2026",
+   "doi": "10.3389/fnut.2026.2016589",
+   "pmc": "PMC13878891",
+   "effects": [
+    {
+     "marker": "igf1",
+     "direction": "no change",
+     "who": "not measured for mazdutide in this study",
+     "design": "retrospective cohort study",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "melatonin",
@@ -12605,6 +12999,64 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "omega3",
+   "name": "Omega-3 fish oil",
+   "via": "",
+   "pmid": "43148836",
+   "title": "Combined fish oil and fermentable fiber supplementation substantially remodel the circulating lipidome in a randomized trial in older healthy adults.",
+   "journal": "Am J Clin Nutr",
+   "year": "2026",
+   "doi": "10.1016/j.ajcnut.2026.101665",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "lipids",
+     "direction": "down",
+     "who": "27 healthy adults aged 50-75 y receiving fish oil plus soluble corn fiber",
+     "design": "randomized crossover trial",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "omega3",
+   "name": "Omega-3 fish oil",
+   "via": "",
+   "pmid": "43191293",
+   "title": "Fish oil, olive oil, linseed oil, and 1,3-diacylglycerol oil for glycemic and lipid management in type 2 diabetes: a Bayesian network meta-analysis of randomized controlled trials.",
+   "journal": "Food Funct",
+   "year": "2026",
+   "doi": "10.1039/d6fo02556k",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "lipids",
+     "direction": "down",
+     "who": "people with type 2 diabetes in pooled randomized trials (network meta-analysis)",
+     "design": "Bayesian network meta-analysis of RCTs",
+     "gap": false
+    },
+    {
+     "marker": "lipids",
+     "direction": "up",
+     "who": "people with type 2 diabetes in Western populations (LDL-C subgroup)",
+     "design": "Bayesian network meta-analysis of RCTs",
+     "gap": false
+    },
+    {
+     "marker": "glucose",
+     "direction": "no change",
+     "who": "people with type 2 diabetes in pooled randomized trials (fasting blood glucose, CrI included zero)",
+     "design": "Bayesian network meta-analysis of RCTs",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "orforglipron",
    "name": "Orforglipron",
    "via": "",
@@ -13173,6 +13625,42 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "orforglipron",
+   "name": "Orforglipron",
+   "via": "",
+   "pmid": "43221852",
+   "title": "Once-Daily Oral Orforglipron for Obesity With or Without Type 2 Diabetes Beyond Weight Loss: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2026",
+   "doi": "10.1210/clinem/dgag507",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "liver",
+     "direction": "down",
+     "who": "adults with obesity with or without type 2 diabetes in RCTs",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": true
+    },
+    {
+     "marker": "kidney",
+     "direction": "down",
+     "who": "adults with obesity with or without type 2 diabetes in RCTs (UACR)",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": false
+    },
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "adults with obesity with or without type 2 diabetes in RCTs (HbA1c targets)",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "oxytocin",
@@ -14404,6 +14892,42 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "probiotic",
+   "name": "Probiotics",
+   "via": "",
+   "pmid": "43213933",
+   "title": "Comparative efficacy of different probiotic formulations for metabolic dysfunction-associated steatotic liver disease: a systematic review and network meta-analysis.",
+   "journal": "Front Nutr",
+   "year": "2026",
+   "doi": "10.3389/fnut.2026.2020874",
+   "pmc": "PMC13881782",
+   "effects": [
+    {
+     "marker": "liver",
+     "direction": "down",
+     "who": "patients with MASLD receiving probiotic formulations vs placebo (14 RCTs, 851 participants)",
+     "design": "systematic review and network meta-analysis",
+     "gap": true
+    },
+    {
+     "marker": "lipids",
+     "direction": "down",
+     "who": "patients with MASLD receiving Bifidobacterium+Lactobacillus+Streptococcus vs placebo (total cholesterol)",
+     "design": "systematic review and network meta-analysis",
+     "gap": true
+    },
+    {
+     "marker": "glucose",
+     "direction": "no change",
+     "who": "patients with MASLD receiving probiotic formulations (HOMA-IR compared among interventions)",
+     "design": "systematic review and network meta-analysis",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "raloxifene",
@@ -16178,6 +16702,28 @@
    "id": "semaglutide",
    "name": "Semaglutide",
    "via": "",
+   "pmid": "43000189",
+   "title": "Longitudinal Taxonomic and Predicted Functional Gut Microbiome Responses to Tirzepatide and Semaglutide: An Exploratory Secondary Analysis of the OMDOT-1 Randomized Controlled Trial.",
+   "journal": "Diabetes Obes Metab",
+   "year": "2026",
+   "doi": "10.1111/dom.71533",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "no change",
+     "who": "36 adults with type 2 diabetes in RCT",
+     "design": "randomized trial secondary analysis",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "semaglutide",
+   "name": "Semaglutide",
+   "via": "",
    "pmid": "43050287",
    "title": "Semaglutide Effect on Kidney, Cardiovascular, and Mortality Outcomes in Racial and Ethnic Groups: FLOW Trial Post Hoc Analyses.",
    "journal": "Clin J Am Soc Nephrol",
@@ -16419,6 +16965,28 @@
    "id": "semaglutide",
    "name": "Semaglutide",
    "via": "",
+   "pmid": "43168141",
+   "title": "Annual Total eGFR Slope and Cardiovascular and Kidney Outcomes of Semaglutide in Adults With and Without Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+   "journal": "Diabetes Obes Metab",
+   "year": "2026",
+   "doi": "10.1111/dom.71604",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "kidney",
+     "direction": "up",
+     "who": "adults with T2D at high CV risk or CKD, and non-diabetic adults with overweight/obesity, pooled trials",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "semaglutide",
+   "name": "Semaglutide",
+   "via": "",
    "pmid": "43181990",
    "title": "Semaglutide and Tirzepatide in Adults with Type 1 Diabetes: A Systematic Review and Single-Arm Meta-Analysis of Continuous Glucose Monitoring and Metabolic Outcomes.",
    "journal": "Diabetes Technol Ther",
@@ -16436,6 +17004,79 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "semaglutide",
+   "name": "Semaglutide",
+   "via": "",
+   "pmid": "43200024",
+   "title": "Metformin and GLP-1 receptor agonists for antipsychotic-induced metabolic disturbances: a systematic review and network meta-analysis.",
+   "journal": "BMC Med",
+   "year": "2026",
+   "doi": "10.1186/s12916-026-05280-2",
+   "pmc": "PMC13879066",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "patients with antipsychotic-induced metabolic disturbances in pooled RCTs",
+     "design": "systematic review and network meta-analysis",
+     "gap": false
+    },
+    {
+     "marker": "hematocrit",
+     "direction": "no change",
+     "who": "patients with antipsychotic-induced metabolic disturbances in pooled RCTs",
+     "design": "systematic review and network meta-analysis",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "semaglutide",
+   "name": "Semaglutide",
+   "via": "",
+   "pmid": "43200089",
+   "title": "Effectiveness and tolerability of switching to once-weekly semaglutide in GLP-1 receptor agonist-experienced adults with type 2 diabetes: a systematic review and meta-analysis.",
+   "journal": "Diabetol Metab Syndr",
+   "year": "2026",
+   "doi": "10.1186/s13098-026-02342-6",
+   "pmc": "PMC13878910",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "adults with type 2 diabetes switched from another GLP-1RA to semaglutide",
+     "design": "systematic review and meta-analysis",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "semaglutide",
+   "name": "Semaglutide",
+   "via": "",
+   "pmid": "43218317",
+   "title": "Transient proximal tubular dysfunction (Fanconi-like Syndrome) associated with semaglutide therapy in the setting of rapid weight loss and severe dietary restriction: a diagnostic challenge.",
+   "journal": "BMC Nephrol",
+   "year": "2026",
+   "doi": "10.1186/s12882-026-05405-y",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "kidney",
+     "direction": "down",
+     "who": "34-year-old woman with obesity on semaglutide, case report",
+     "design": "case report",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "semax",
@@ -17483,6 +18124,28 @@
    ],
    "by": "Claude",
    "first_seen": "2026-11-16"
+  },
+  {
+   "id": "survodutide",
+   "name": "Survodutide",
+   "via": "",
+   "pmid": "43067363",
+   "title": "Prediction of Liver Histology Response by Noninvasive Tests: Exploratory Analysis of the Survodutide Phase 2 Trial.",
+   "journal": "Clin Gastroenterol Hepatol",
+   "year": "2026",
+   "doi": "10.1016/j.cgh.2026.10.038",
+   "pmc": "",
+   "effects": [
+    {
+     "marker": "liver",
+     "direction": "down",
+     "who": "295 adults with F1-F3 MASH fibrosis given survodutide or placebo",
+     "design": "post-hoc analysis of phase 2 trial",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "ta1",
@@ -19355,6 +20018,57 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "tirzepatide",
+   "name": "Tirzepatide",
+   "via": "",
+   "pmid": "43195467",
+   "title": "Cardiometabolic and Hepatic Outcomes of Incretin-Based Therapies in Patients With Type 2 Diabetes and Coexisting Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "journal": "Cureus",
+   "year": "2026",
+   "doi": "10.7759/cureus.119684",
+   "pmc": "PMC13870958",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "adults with type 2 diabetes and MASLD in pooled RCTs of incretin therapy",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": false
+    },
+    {
+     "marker": "liver",
+     "direction": "mixed",
+     "who": "adults with type 2 diabetes and MASLD or steatohepatitis in pooled RCTs of incretin therapy",
+     "design": "systematic review and meta-analysis of RCTs",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "tirzepatide",
+   "name": "Tirzepatide",
+   "via": "",
+   "pmid": "43195834",
+   "title": "The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+   "journal": "Saudi Med J",
+   "year": "2026",
+   "doi": "10.15537/1658-3175.8877",
+   "pmc": "PMC13872384",
+   "effects": [
+    {
+     "marker": "glucose",
+     "direction": "down",
+     "who": "adults with overweight or obesity without diabetes receiving tirzepatide",
+     "design": "systematic review and meta-analysis",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "tongkatali",
    "name": "Tongkat ali",
    "via": "",
@@ -19542,6 +20256,28 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "tretinoin",
+   "name": "Tretinoin",
+   "via": "",
+   "pmid": "43193690",
+   "title": "All-trans retinoic acid combined with thrombopoietin receptor agonists for refractory cancer therapy-induced thrombocytopenia: a retrospective single-center study.",
+   "journal": "Ann Hematol",
+   "year": "2026",
+   "doi": "10.1007/s00277-026-07287-4",
+   "pmc": "PMC13873955",
+   "effects": [
+    {
+     "marker": "liver",
+     "direction": "up",
+     "who": "4 of 28 patients with refractory cancer therapy-induced thrombocytopenia receiving ATRA plus TPO-RA",
+     "design": "retrospective single-center study",
+     "gap": true
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "triptorelin",
@@ -19840,6 +20576,28 @@
    ],
    "by": "Claude",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "triptorelin",
+   "name": "Triptorelin",
+   "via": "",
+   "pmid": "43189171",
+   "title": "Case Report: Delayed diagnosis of Kallmann syndrome in a woman with primary amenorrhea and anosmia.",
+   "journal": "Front Endocrinol (Lausanne)",
+   "year": "2026",
+   "doi": "10.3389/fendo.2026.2029435",
+   "pmc": "PMC13864400",
+   "effects": [
+    {
+     "marker": "gonadotropins",
+     "direction": "mixed",
+     "who": "one 23-year-old woman with Kallmann syndrome given triptorelin stimulation test",
+     "design": "case report",
+     "gap": false
+    }
+   ],
+   "by": "Claude",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "turkesterone",
@@ -20476,6 +21234,7 @@
   "b12:43021438",
   "b12:43022065",
   "b12:43030445",
+  "b12:43045816",
   "b12:43048031",
   "b12:43063022",
   "b12:43068741",
@@ -20483,6 +21242,7 @@
   "b12:43077030",
   "b12:43077710",
   "b12:43081493",
+  "b12:43085720",
   "b12:43090449",
   "b12:43107957",
   "b12:43114714",
@@ -20491,7 +21251,11 @@
   "b12:43143257",
   "b12:43143590",
   "b12:43149836",
+  "b12:43151410",
+  "b12:43156460",
+  "b12:43174923",
   "b12:43184593",
+  "b12:43208853",
   "berberine:28317482",
   "berberine:30637820",
   "berberine:30644763",
@@ -20531,6 +21295,8 @@
   "berberine:43176679",
   "berberine:43179604",
   "berberine:43184808",
+  "berberine:43209514",
+  "berberine:43216696",
   "bpc157:28641541",
   "bpc157:39909207",
   "bpc157:41471311",
@@ -20542,6 +21308,7 @@
   "bpc157:42943255",
   "bpc157:43056390",
   "bpc157:43122278",
+  "bpc157:43209787",
   "cabergoline:10338264",
   "cabergoline:25248589",
   "cabergoline:25450859",
@@ -20571,6 +21338,7 @@
   "cabergoline:43142061",
   "cabergoline:43144297",
   "cabergoline:43145831",
+  "cabergoline:43201814",
   "cagrilintide:38184193",
   "cagrilintide:38286487",
   "cagrilintide:39868309",
@@ -20619,6 +21387,7 @@
   "cjc1295:42395176",
   "cjc1295:42578445",
   "cjc1295:42862021",
+  "cjc1295:43209787",
   "clomiphene:133709",
   "clomiphene:14596653",
   "clomiphene:1959510",
@@ -20637,6 +21406,10 @@
   "clomiphene:43032714",
   "clomiphene:43046285",
   "clomiphene:43100921",
+  "clomiphene:43112993",
+  "clomiphene:43188719",
+  "clomiphene:43189552",
+  "clomiphene:43213718",
   "collagen:18385903",
   "collagen:19386527",
   "collagen:28740282",
@@ -20724,6 +21497,7 @@
   "creatine:42929050",
   "creatine:42934368",
   "creatine:42975550",
+  "creatine:42993685",
   "creatine:42995395",
   "creatine:43005394",
   "creatine:43012793",
@@ -20756,6 +21530,11 @@
   "creatine:43171027",
   "creatine:43178777",
   "creatine:43186842",
+  "creatine:43189219",
+  "creatine:43195669",
+  "creatine:43196158",
+  "creatine:43214386",
+  "creatine:43214882",
   "curcumin:28485496",
   "curcumin:28884496",
   "curcumin:31398884",
@@ -20805,6 +21584,7 @@
   "curcumin:43176519",
   "curcumin:43176911",
   "curcumin:43178233",
+  "curcumin:43201802",
   "dapagliflozin:32403420",
   "dapagliflozin:32862232",
   "dapagliflozin:34139987",
@@ -20827,6 +21607,7 @@
   "dapagliflozin:42975136",
   "dapagliflozin:42981857",
   "dapagliflozin:42994903",
+  "dapagliflozin:43004293",
   "dapagliflozin:43005229",
   "dapagliflozin:43005596",
   "dapagliflozin:43021143",
@@ -20914,6 +21695,9 @@
   "dhea:43169294",
   "dhea:43178199",
   "dhea:43179889",
+  "dhea:43198252",
+  "dhea:43205122",
+  "dhea:43218066",
   "dihexa:41490200",
   "dsip:1285360",
   "dsip:1336202",
@@ -20997,6 +21781,7 @@
   "empagliflozin:43057441",
   "empagliflozin:43101041",
   "empagliflozin:43139733",
+  "empagliflozin:43151508",
   "empagliflozin:43163982",
   "empagliflozin:43167563",
   "empagliflozin:43170066",
@@ -21026,6 +21811,10 @@
   "enclomiphene:43032714",
   "enclomiphene:43046285",
   "enclomiphene:43100921",
+  "enclomiphene:43112993",
+  "enclomiphene:43188719",
+  "enclomiphene:43189552",
+  "enclomiphene:43213718",
   "enclomiphene:6439216",
   "epithalon:12374906",
   "epithalon:38430634",
@@ -21078,6 +21867,8 @@
   "estradiol:42964865",
   "estradiol:42973680",
   "estradiol:42978133",
+  "estradiol:42993828",
+  "estradiol:43000403",
   "estradiol:43002312",
   "estradiol:43022755",
   "estradiol:43026381",
@@ -21105,9 +21896,12 @@
   "estradiol:43129482",
   "estradiol:43131467",
   "estradiol:43132325",
+  "estradiol:43140162",
   "estradiol:43140415",
+  "estradiol:43140873",
   "estradiol:43146240",
   "estradiol:43178230",
+  "estradiol:43211279",
   "exemestane:10514021",
   "exemestane:10572233",
   "exemestane:10731118",
@@ -21194,6 +21988,7 @@
   "follistatin:42942139",
   "follistatin:43042771",
   "follistatin:43126332",
+  "follistatin:43194254",
   "fsh:12534318",
   "fsh:18627209",
   "fsh:19627705",
@@ -21217,6 +22012,7 @@
   "fsh:43079081",
   "fsh:43100921",
   "fsh:43175954",
+  "fsh:43208669",
   "ghkcu:25745767",
   "ghkcu:32983753",
   "ghkcu:41490200",
@@ -21304,10 +22100,13 @@
   "glutathione:42963479",
   "glutathione:42973343",
   "glutathione:42988069",
+  "glutathione:42994575",
   "glutathione:42995927",
   "glutathione:43001726",
   "glutathione:43008930",
   "glutathione:43011381",
+  "glutathione:43011481",
+  "glutathione:43015035",
   "glutathione:43027032",
   "glutathione:43032715",
   "glutathione:43039130",
@@ -21321,6 +22120,7 @@
   "glutathione:43054207",
   "glutathione:43055128",
   "glutathione:43063836",
+  "glutathione:43067217",
   "glutathione:43073658",
   "glutathione:43084926",
   "glutathione:43089104",
@@ -21335,7 +22135,9 @@
   "glutathione:43147451",
   "glutathione:43151443",
   "glutathione:43152395",
+  "glutathione:43156574",
   "glutathione:43177396",
+  "glutathione:43196158",
   "glycine:17713414",
   "glycine:19936667",
   "glycine:33268508",
@@ -21452,6 +22254,11 @@
   "hcg:43156404",
   "hcg:43157829",
   "hcg:43175954",
+  "hcg:43189554",
+  "hcg:43190119",
+  "hcg:43208624",
+  "hcg:43217394",
+  "hcg:43218256",
   "hcg:492636",
   "hexarelin:10193871",
   "hexarelin:10226781",
@@ -21506,6 +22313,9 @@
   "hmg:43160173",
   "hmg:43175954",
   "hmg:43178173",
+  "hmg:43200526",
+  "hmg:43208669",
+  "hmg:43216636",
   "humanin:12391601",
   "humanin:25738459",
   "humanin:27082450",
@@ -21554,6 +22364,7 @@
   "ipamorelin:42395176",
   "ipamorelin:42578445",
   "ipamorelin:42862021",
+  "ipamorelin:43209787",
   "iron:22141211",
   "iron:25729686",
   "iron:27784544",
@@ -21621,8 +22432,11 @@
   "iron:43126233",
   "iron:43139653",
   "iron:43147526",
+  "iron:43151410",
   "iron:43161121",
   "iron:43186315",
+  "iron:43189353",
+  "iron:43214273",
   "kisspeptin:18193176",
   "kisspeptin:24782009",
   "kisspeptin:28531286",
@@ -21661,6 +22475,9 @@
   "kisspeptin:43169310",
   "kisspeptin:43182216",
   "kisspeptin:43184285",
+  "kisspeptin:43216274",
+  "kisspeptin:43218052",
+  "kisspeptin:43221955",
   "kpv:15102092",
   "kpv:22178636",
   "kpv:35496263",
@@ -21689,6 +22506,7 @@
   "ldn:42871841",
   "ldn:42986262",
   "ldn:43058044",
+  "ldn:43196287",
   "letrozole:33466886",
   "letrozole:34171379",
   "letrozole:35072927",
@@ -21729,9 +22547,14 @@
   "letrozole:43081084",
   "letrozole:43100921",
   "letrozole:43105086",
+  "letrozole:43112993",
   "letrozole:43128622",
   "letrozole:43150239",
   "letrozole:43181253",
+  "letrozole:43194862",
+  "letrozole:43205122",
+  "letrozole:43213718",
+  "letrozole:43219923",
   "leuprolide:15783246",
   "leuprolide:15801868",
   "leuprolide:15966561",
@@ -21760,6 +22583,7 @@
   "lions:40183792",
   "lions:41280379",
   "lions:41300379",
+  "lions:43191812",
   "liraglutide:26497479",
   "liraglutide:31279427",
   "liraglutide:31958967",
@@ -21873,6 +22697,7 @@
   "mag:43046452",
   "mag:43046714",
   "mag:43050710",
+  "mag:43053108",
   "mag:43053948",
   "mag:43081680",
   "mag:43089584",
@@ -21886,9 +22711,12 @@
   "mag:43116930",
   "mag:43121586",
   "mag:43128432",
+  "mag:43142117",
   "mag:43156166",
   "mag:43174865",
   "mag:43186440",
+  "mag:43200134",
+  "mag:43218551",
   "mazdutide:40081498",
   "mazdutide:40479843",
   "mazdutide:41025406",
@@ -21944,14 +22772,21 @@
   "melatonin:43042345",
   "melatonin:43042762",
   "melatonin:43053229",
+  "melatonin:43075836",
   "melatonin:43081037",
   "melatonin:43110326",
   "melatonin:43114007",
   "melatonin:43129388",
+  "melatonin:43134425",
   "melatonin:43135188",
   "melatonin:43156321",
+  "melatonin:43168256",
   "melatonin:43173213",
   "melatonin:43183923",
+  "melatonin:43190252",
+  "melatonin:43208013",
+  "melatonin:43209125",
+  "melatonin:43219619",
   "metformin:10400405",
   "metformin:23628280",
   "metformin:27923166",
@@ -22003,8 +22838,10 @@
   "metformin:42978981",
   "metformin:42980480",
   "metformin:43002634",
+  "metformin:43003454",
   "metformin:43017338",
   "metformin:43019369",
+  "metformin:43032907",
   "metformin:43035953",
   "metformin:43048285",
   "metformin:43049177",
@@ -22017,13 +22854,17 @@
   "metformin:43072584",
   "metformin:43090035",
   "metformin:43093348",
+  "metformin:43097300",
   "metformin:43104900",
   "metformin:43115533",
   "metformin:43132596",
   "metformin:43140775",
   "metformin:43144101",
+  "metformin:43151106",
   "metformin:43155985",
   "metformin:43159525",
+  "metformin:43165606",
+  "metformin:43174900",
   "metformin:43177840",
   "metformin:43184146",
   "methyleneblue:12845393",
@@ -22063,6 +22904,7 @@
   "methyleneblue:43171222",
   "methyleneblue:43180811",
   "methyleneblue:43184675",
+  "methyleneblue:43192225",
   "mgf:12023866",
   "mgf:17354613",
   "mgf:17822355",
@@ -22157,6 +22999,7 @@
   "mt2:16166222",
   "mt2:34440144",
   "mt2:42862021",
+  "mt2:43209787",
   "nac:11056417",
   "nac:17723918",
   "nac:21443811",
@@ -22205,6 +23048,9 @@
   "nac:43165812",
   "nac:43177396",
   "nac:43186160",
+  "nac:43195669",
+  "nac:43208775",
+  "nac:43216543",
   "nad:17554232",
   "nad:26215259",
   "nad:27651178",
@@ -22258,6 +23104,9 @@
   "nad:43160570",
   "nad:43160627",
   "nad:43181248",
+  "nad:43191904",
+  "nad:43197625",
+  "nad:43211930",
   "nmn:34326206",
   "nmn:35173682",
   "nmn:35276741",
@@ -22276,6 +23125,7 @@
   "nmn:43041458",
   "nmn:43139255",
   "nmn:43150239",
+  "nmn:43191904",
   "nr:30990964",
   "nr:31240235",
   "nr:34056649",
@@ -22356,6 +23206,8 @@
   "orforglipron:42556625",
   "orforglipron:42830762",
   "orforglipron:42871841",
+  "orforglipron:43199161",
+  "orforglipron:43214255",
   "oxytocin:12672376",
   "oxytocin:27681116",
   "oxytocin:31866881",
@@ -22411,6 +23263,10 @@
   "oxytocin:43135897",
   "oxytocin:43170030",
   "oxytocin:43178230",
+  "oxytocin:43189040",
+  "oxytocin:43189527",
+  "oxytocin:43203145",
+  "oxytocin:43212158",
   "oxytocin:9551709",
   "pegmgf:42395176",
   "pemvidutide:20383346",
@@ -22479,6 +23335,7 @@
   "pregnenolone:43105471",
   "pregnenolone:43126193",
   "pregnenolone:43178563",
+  "pregnenolone:43188198",
   "pregnenolone:6213544",
   "probiotic:26869611",
   "probiotic:31465625",
@@ -22516,21 +23373,25 @@
   "probiotic:43030131",
   "probiotic:43030137",
   "probiotic:43030299",
+  "probiotic:43054519",
   "probiotic:43057616",
   "probiotic:43069016",
   "probiotic:43092897",
   "probiotic:43095634",
+  "probiotic:43098372",
   "probiotic:43100684",
   "probiotic:43105086",
   "probiotic:43105565",
   "probiotic:43111672",
   "probiotic:43115481",
+  "probiotic:43115494",
   "probiotic:43118733",
   "probiotic:43134799",
   "probiotic:43135648",
   "probiotic:43164059",
   "probiotic:43165064",
   "probiotic:43187256",
+  "probiotic:43196454",
   "progesterone:10768143",
   "progesterone:133709",
   "progesterone:2187004",
@@ -22603,9 +23464,13 @@
   "progesterone:43131626",
   "progesterone:43131856",
   "progesterone:43133030",
+  "progesterone:43139969",
   "progesterone:43140415",
+  "progesterone:43145896",
+  "progesterone:43148458",
   "progesterone:43151507",
   "progesterone:43164402",
+  "progesterone:43164916",
   "progesterone:43166716",
   "progesterone:43177396",
   "progesterone:43181341",
@@ -22613,6 +23478,10 @@
   "progesterone:43183884",
   "progesterone:43184285",
   "progesterone:43184603",
+  "progesterone:43192265",
+  "progesterone:43195908",
+  "progesterone:43210623",
+  "progesterone:43218256",
   "pt141:15349141",
   "pt141:15672123",
   "pt141:16179960",
@@ -22634,6 +23503,7 @@
   "pt141:39846877",
   "pt141:42144994",
   "pt141:42862021",
+  "pt141:43209787",
   "raloxifene:10983739",
   "raloxifene:12099668",
   "raloxifene:12549992",
@@ -22714,8 +23584,10 @@
   "rapamycin:43113446",
   "rapamycin:43116832",
   "rapamycin:43126217",
+  "rapamycin:43159004",
   "rapamycin:43161254",
   "rapamycin:43181918",
+  "rapamycin:43216549",
   "retatrutide:38471571",
   "retatrutide:38687506",
   "retatrutide:39335551",
@@ -22785,8 +23657,11 @@
   "semaglutide:43107182",
   "semaglutide:43149514",
   "semaglutide:43150772",
+  "semaglutide:43151106",
   "semaglutide:43156193",
   "semaglutide:43170830",
+  "semaglutide:43174854",
+  "semaglutide:43202560",
   "semax:10741256",
   "semax:11517472",
   "semax:16996699",
@@ -22813,6 +23688,7 @@
   "sermorelin:42395176",
   "sermorelin:42465868",
   "sermorelin:42862021",
+  "sermorelin:43209787",
   "sermorelin:8772599",
   "sildenafil:11284421",
   "sildenafil:12508460",
@@ -22855,6 +23731,7 @@
   "somatropin:43110390",
   "somatropin:43124848",
   "somatropin:43141465",
+  "somatropin:43203988",
   "somatropin:8075475",
   "spironolactone:11702316",
   "spironolactone:14704263",
@@ -22889,6 +23766,8 @@
   "spironolactone:43127902",
   "spironolactone:43142092",
   "spironolactone:43152802",
+  "spironolactone:43201615",
+  "spironolactone:43210609",
   "ss31:15341391",
   "ss31:24860647",
   "ss31:26633327",
@@ -22909,6 +23788,7 @@
   "ss31:41128021",
   "ss31:41731578",
   "ss31:42033524",
+  "ss31:43200846",
   "survodutide:37330144",
   "survodutide:38560764",
   "survodutide:39400355",
@@ -22996,6 +23876,7 @@
   "tamoxifen:43142061",
   "tamoxifen:43147723",
   "tamoxifen:43180016",
+  "tamoxifen:43216894",
   "tamoxifen:8283927",
   "taurine:26695545",
   "taurine:26918249",
@@ -23062,6 +23943,7 @@
   "tb500:42578445",
   "tb500:43056390",
   "tb500:43122278",
+  "tb500:43209787",
   "telmisartan:16563943",
   "telmisartan:16637783",
   "telmisartan:19286752",
@@ -23077,6 +23959,8 @@
   "telmisartan:39711803",
   "telmisartan:40466878",
   "telmisartan:42019018",
+  "telmisartan:43197680",
+  "telmisartan:43201140",
   "tesamorelin:20216906",
   "tesamorelin:22748602",
   "tesamorelin:27192539",
@@ -23141,6 +24025,7 @@
   "testosterone:42971511",
   "testosterone:42975080",
   "testosterone:42988875",
+  "testosterone:42989303",
   "testosterone:42998350",
   "testosterone:43011274",
   "testosterone:43012266",
@@ -23160,8 +24045,10 @@
   "testosterone:43119202",
   "testosterone:43125575",
   "testosterone:43140415",
+  "testosterone:43167161",
   "testosterone:43171009",
   "testosterone:43184453",
+  "testosterone:43199393",
   "tirzepatide:35807558",
   "tirzepatide:36498958",
   "tirzepatide:36751934",
@@ -23197,6 +24084,7 @@
   "tirzepatide:43170830",
   "tirzepatide:43174854",
   "tirzepatide:43178861",
+  "tirzepatide:43203087",
   "tongkatali:22924057",
   "tongkatali:22966245",
   "tongkatali:24386995",
@@ -23311,6 +24199,7 @@
   "vitd3:43039282",
   "vitd3:43041770",
   "vitd3:43047534",
+  "vitd3:43066583",
   "vitd3:43066631",
   "vitd3:43069227",
   "vitd3:43069799",
@@ -23321,6 +24210,8 @@
   "vitd3:43089349",
   "vitd3:43095524",
   "vitd3:43096887",
+  "vitd3:43100011",
+  "vitd3:43122630",
   "vitd3:43130813",
   "vitd3:43133120",
   "vitd3:43140429",
@@ -23332,6 +24223,8 @@
   "vitd3:43178233",
   "vitd3:43181585",
   "vitd3:43181909",
+  "vitd3:43195602",
+  "vitd3:43207858",
   "zinc:2407097",
   "zinc:25729686",
   "zinc:28618722",
@@ -23383,6 +24276,7 @@
   "zinc:43042771",
   "zinc:43054725",
   "zinc:43062995",
+  "zinc:43069859",
   "zinc:43077958",
   "zinc:43080346",
   "zinc:43091766",
@@ -23392,6 +24286,7 @@
   "zinc:43127201",
   "zinc:43135897",
   "zinc:43160343",
+  "zinc:43197261",
   "zinc:8829089"
  ]
 }
